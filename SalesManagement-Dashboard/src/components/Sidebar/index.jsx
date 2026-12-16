@@ -3,7 +3,7 @@ import "./Sidebar.css";
 import { LiaShopware } from 'react-icons/lia';
 import { FaTimes } from 'react-icons/fa';
 import { FaSquarePen } from 'react-icons/fa6';
-import {sidebar} from "../../source"
+import { sidebar } from "../../source"
 
 const Sidebar = ({
     show,
@@ -23,14 +23,14 @@ const Sidebar = ({
                 </div>
                 <div className="middle">
                     <button className="btn btn__primary">
-                        <FaSquarePen/>
+                        <FaSquarePen />
                         <span>New Message</span>
                     </button>
                     <div className="tabs__container">
                         {
-                            sidebar.map{(list,index)=>{
-                                <h3 className={`tab ${list.route === "/" ? 'active':''}`} key={index}>
-                                    
+                            sidebar.map{(list, index) => {
+                                <h3 className={`tab ${list.route === "/" ? 'active' : ''}`} key={index}>
+
                                 </h3>
                             }}
                         }
