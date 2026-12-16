@@ -162,3 +162,4 @@ export const trendingProducts = [
       discount:"30%",
     },
   ]
+  
