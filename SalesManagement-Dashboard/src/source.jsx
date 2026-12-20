@@ -46,7 +46,7 @@ export  const sidebar = [
         route:"",
         icon:<IoSettingsOutline/>,
     },
-]
+];
 export const userMenus = [
     {name:"Profile", route:"#"},
     {name:"Settings", route:"#"},
