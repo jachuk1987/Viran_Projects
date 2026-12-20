@@ -116,7 +116,7 @@ export const orders = [
         status:0,//0 = cancelled, 1 = delivered, 2 =processing
         productPrice: "$8.9",
     },
-]
+];
 
 export const trendingProducts = [
     {
