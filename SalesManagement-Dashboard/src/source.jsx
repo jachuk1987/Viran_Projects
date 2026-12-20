@@ -161,5 +161,5 @@ export const trendingProducts = [
       price:"$376",
       discount:"30%",
     },
-  ]
+  ];
   
