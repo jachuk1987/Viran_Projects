@@ -1,5 +1,5 @@
 import "./App.css";
-import DashboardWrapper from "./components/DashboardWrapper"
+import DashboardWrapper from "./components/DashboardWrapper";
 function App() {
   
   return (
