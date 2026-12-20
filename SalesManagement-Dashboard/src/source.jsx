@@ -51,7 +51,7 @@ export const userMenus = [
     {name:"Profile", route:"#"},
     {name:"Settings", route:"#"},
     {name:"Logout", route:"#"},
-]
+];
 export const orders = [
     {
         customerName:"Ngozi Eze",
