@@ -7,7 +7,7 @@ import { VscSourceControl } from "react-icons/vsc"
 import { IoSettingsOutline } from "react-icons/io5"
 import {profile2,profile3,profile4,profile5,
         profile6,profile7,profile8
-} from './assets/images'
+} from './assets/images';
 
 export  const sidebar = [
     {
