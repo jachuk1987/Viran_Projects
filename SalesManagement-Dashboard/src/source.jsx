@@ -3,7 +3,7 @@ import { FiUsers } from "react-icons/fi"
 import { BsChatSquareDots } from "react-icons/bs"
 import { FaSitemap } from "react-icons/fa6"
 import { HiOutlineShoppingBag } from "react-icons/hi2"
-import { VscSourceControl } from "react-icons/vsc";
+import { VscSourceControl } from "react-icons/vsc"
 import { IoSettingsOutline } from "react-icons/io5";
 import {
     profile2, profile3, profile4, profile5,
