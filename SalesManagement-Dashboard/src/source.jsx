@@ -1,4 +1,4 @@
-import { MdSpaceDashboard } from "react-icons/md";
+import { MdSpaceDashboard } from "react-icons/md"
 import { FiUsers } from "react-icons/fi";
 import { BsChatSquareDots } from "react-icons/bs";
 import { FaSitemap } from "react-icons/fa6";
